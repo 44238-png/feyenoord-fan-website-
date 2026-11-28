@@ -145,10 +145,10 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 13,
-      "wins": 9,
+      "played": 14,
+      "wins": 10,
       "draws": 2,
-      "points": 29
+      "points": 32
     },
     {
       "position": 2,
@@ -201,15 +201,15 @@
     {
       "position": 8,
       "team": "SC Cambuur-Leeuwarden",
-      "played": 13,
+      "played": 14,
       "wins": 5,
-      "draws": 3,
-      "points": 18
+      "draws": 4,
+      "points": 19
     },
     {
       "position": 9,
       "team": "Go Ahead Eagles",
-      "played": 13,
+      "played": 14,
       "wins": 4,
       "draws": 5,
       "points": 17
@@ -249,10 +249,10 @@
     {
       "position": 14,
       "team": "Sparta Rotterdam",
-      "played": 13,
+      "played": 14,
       "wins": 3,
-      "draws": 3,
-      "points": 12
+      "draws": 4,
+      "points": 13
     },
     {
       "position": 15,
@@ -289,22 +289,40 @@
   ],
   "fr12": [
     {
-      "title": "28 november 2026 Feyenoord-selectie massaal gesteund door supporters met gezang en fakkels 15:17 549",
+      "title": "28 november 2026 Rigaux bedreigd tijdens transferperiode: ''Berichten die over je familie gaan'' 22:00 366",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-selectie-massaal-gesteund-door-supporters-met-gezang-en-fakkels"
+      "url": "https://www.fr12.nl/nieuws/rigaux-bedreigd-tijdens-transferperiode-berichten-die-over-je-familie-gaan"
     },
     {
-      "title": "27 november 2026 Feyenoord maakt details bekend over voorprogramma en afscheid oud-spelers 09:34 220",
+      "title": "27 november 2026 Feyenoord maakt details bekend over voorprogramma en afscheid oud-spelers 09:34 223",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-organiseert-uitgebreid-voorprogramma-en-neemt-afscheid-van-ueda-en-trauner"
     },
     {
-      "title": "27 november 2026 Slot: ''Dat hij een sensatie bij Feyenoord is geworden, heeft me niet verrast'' 07:52 214",
+      "title": "27 november 2026 Slot: ''Dat hij een sensatie bij Feyenoord is geworden, heeft me niet verrast'' 07:52 215",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/slot-dat-hij-een-sensatie-bij-feyenoord-is-geworden-heeft-me-niet-verrast"
+    },
+    {
+      "title": "MATCHDAY! Feyenoord wil negatieve reeks doorbreken tegen Ajax",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-wil-negatieve-reeks-doorbreken-tegen-ajax"
+    },
+    {
+      "title": "Rigaux bedreigd tijdens transferperiode: ''Berichten die over je familie gaan''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/rigaux-bedreigd-tijdens-transferperiode-berichten-die-over-je-familie-gaan"
+    },
+    {
+      "title": "Oud-ploeggenoot blikt terug op moeilijke periode: ''Hadj Moussa dacht zelfs aan stoppen''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/oud-ploeggenoot-blikt-terug-op-moeilijke-periode-hadj-moussa-dacht-zelfs-aan-stoppen"
     },
     {
       "title": "Feyenoord-selectie massaal gesteund door supporters met gezang en fakkels",
@@ -329,25 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/rigaux-houdt-vast-aan-eigen-beleid-naar-de-dagkoers-van-de-emotie-hoef-je-niet-te-veel-te-luisteren"
-    },
-    {
-      "title": "Boëtius zocht contact met St. Juste: ''Alsjeblieft, geef die jongen het vertrouwen''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/boetius-zocht-contact-met-st-juste-alsjeblieft-geef-die-jongen-het-vertrouwen"
-    },
-    {
-      "title": "Kieft ziet gemis bij Feyenoord: ''Weinig ervaren spelers die alles al hebben meegemaakt''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/kieft-ziet-gemis-bij-feyenoord-weinig-ervaren-spelers-die-alles-al-hebben-meegemaakt"
-    },
-    {
-      "title": "Krabbendam: \"Dat kan nog, maar dan moet je wel van Ajax winnen dit weekend\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/krabbendam-dat-kan-nog-maar-dan-moet-je-wel-van-ajax-winnen-dit-weekend"
     }
   ],
-  "updated": "2026-11-28T17:45:42.592492+00:00"
+  "updated": "2026-11-28T23:31:46.655493+00:00"
 }
