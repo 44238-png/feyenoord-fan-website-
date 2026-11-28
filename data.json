@@ -216,6 +216,14 @@
     },
     {
       "position": 10,
+      "team": "SBV Excelsior",
+      "played": 14,
+      "wins": 5,
+      "draws": 2,
+      "points": 17
+    },
+    {
+      "position": 11,
       "team": "FC Groningen",
       "played": 14,
       "wins": 4,
@@ -223,7 +231,7 @@
       "points": 16
     },
     {
-      "position": 11,
+      "position": 12,
       "team": "PEC Zwolle",
       "played": 13,
       "wins": 4,
@@ -231,19 +239,11 @@
       "points": 15
     },
     {
-      "position": 12,
+      "position": 13,
       "team": "NEC",
       "played": 13,
       "wins": 3,
       "draws": 5,
-      "points": 14
-    },
-    {
-      "position": 13,
-      "team": "SBV Excelsior",
-      "played": 13,
-      "wins": 4,
-      "draws": 2,
       "points": 14
     },
     {
@@ -265,7 +265,7 @@
     {
       "position": 16,
       "team": "Telstar 1963",
-      "played": 13,
+      "played": 14,
       "wins": 2,
       "draws": 4,
       "points": 10
@@ -289,22 +289,40 @@
   ],
   "fr12": [
     {
-      "title": "27 november 2026 Kastenmeier: \"Ik had niet per se verwacht dat hij van keeper zou wisselen\" 16:26 132",
+      "title": "28 november 2026 Feyenoord-selectie massaal gesteund door supporters met gezang en fakkels 15:17 549",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/kastenmeier-ik-had-niet-per-se-verwacht-dat-hij-van-keeper-zou-wisselen"
+      "url": "https://www.fr12.nl/nieuws/feyenoord-selectie-massaal-gesteund-door-supporters-met-gezang-en-fakkels"
     },
     {
-      "title": "27 november 2026 Feyenoord maakt details bekend over voorprogramma en afscheid oud-spelers 09:34 214",
+      "title": "27 november 2026 Feyenoord maakt details bekend over voorprogramma en afscheid oud-spelers 09:34 220",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-organiseert-uitgebreid-voorprogramma-en-neemt-afscheid-van-ueda-en-trauner"
     },
     {
-      "title": "27 november 2026 Slot: ''Dat hij een sensatie bij Feyenoord is geworden, heeft me niet verrast'' 07:52 205",
+      "title": "27 november 2026 Slot: ''Dat hij een sensatie bij Feyenoord is geworden, heeft me niet verrast'' 07:52 214",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/slot-dat-hij-een-sensatie-bij-feyenoord-is-geworden-heeft-me-niet-verrast"
+    },
+    {
+      "title": "Feyenoord-selectie massaal gesteund door supporters met gezang en fakkels",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-selectie-massaal-gesteund-door-supporters-met-gezang-en-fakkels"
+    },
+    {
+      "title": "''Ik voorspel een overwinning van Feyenoord, anders kom ik Rotterdam niet meer binnen''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/ik-voorspel-een-overwinning-van-feyenoord-anders-kom-ik-rotterdam-niet-meer-binnen"
+    },
+    {
+      "title": "Stam blikt terug op Feyenoord: ''Met de kennis achteraf had ik er nooit moeten instappen''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/stam-blikt-terug-op-feyenoord-met-de-kennis-achteraf-had-ik-er-nooit-moeten-instappen"
     },
     {
       "title": "Rigaux: ''Naar de dagkoers van de emotie hoef je niet te veel te luisteren''",
@@ -329,25 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/krabbendam-dat-kan-nog-maar-dan-moet-je-wel-van-ajax-winnen-dit-weekend"
-    },
-    {
-      "title": "Overzicht Academy: O21 afgelast, O19 komt dinsdag pas in actie",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/overzicht-academy-o21-afgelast-o19-komt-dinsdag-pas-in-actie"
-    },
-    {
-      "title": "Schildkamp onthult: ''Zechiël is bij Oranje aangesproken op zijn gedrag''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/schildkamp-onthult-zechiel-is-bij-oranje-aangesproken-op-zijn-gedrag"
-    },
-    {
-      "title": "Vermoedelijke opstelling Feyenoord: Ferri terug in De Klassieker",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-feyenoord-ferri-terug-in-de-klassieker"
     }
   ],
-  "updated": "2026-11-28T09:28:31.667503+00:00"
+  "updated": "2026-11-28T17:45:42.592492+00:00"
 }
