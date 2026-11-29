@@ -240,6 +240,14 @@
     },
     {
       "position": 13,
+      "team": "FC Utrecht",
+      "played": 14,
+      "wins": 4,
+      "draws": 3,
+      "points": 15
+    },
+    {
+      "position": 14,
       "team": "NEC",
       "played": 13,
       "wins": 3,
@@ -247,20 +255,12 @@
       "points": 14
     },
     {
-      "position": 14,
+      "position": 15,
       "team": "Sparta Rotterdam",
       "played": 14,
       "wins": 3,
       "draws": 4,
       "points": 13
-    },
-    {
-      "position": 15,
-      "team": "FC Utrecht",
-      "played": 13,
-      "wins": 3,
-      "draws": 3,
-      "points": 12
     },
     {
       "position": 16,
@@ -273,7 +273,7 @@
     {
       "position": 17,
       "team": "ADO Den Haag",
-      "played": 13,
+      "played": 14,
       "wins": 2,
       "draws": 3,
       "points": 9
@@ -289,65 +289,65 @@
   ],
   "fr12": [
     {
-      "title": "28 november 2026 Rigaux bedreigd tijdens transferperiode: ''Berichten die over je familie gaan'' 22:00 366",
+      "title": "29 november 2026 LIVE 14:30 | Feyenoord - Ajax 14:01 329",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/rigaux-bedreigd-tijdens-transferperiode-berichten-die-over-je-familie-gaan"
+      "url": "https://www.fr12.nl/nieuws/liveblog-de-kuip-is-klaar-voor-nieuwe-editie-van-feyenoord-ajax"
     },
     {
-      "title": "27 november 2026 Feyenoord maakt details bekend over voorprogramma en afscheid oud-spelers 09:34 223",
+      "title": "29 november 2026 Opstelling Feyenoord: Ferri terug in de basis voor Klassieker 13:15 446",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-organiseert-uitgebreid-voorprogramma-en-neemt-afscheid-van-ueda-en-trauner"
+      "url": "https://www.fr12.nl/nieuws/opstelling-feyenoord-ferri-terug-in-de-basis-voor-klassieker"
     },
     {
-      "title": "27 november 2026 Slot: ''Dat hij een sensatie bij Feyenoord is geworden, heeft me niet verrast'' 07:52 215",
+      "title": "29 november 2026 Ajax kwetsbaar op linkerflank: \"Alle ballen moeten vandaag wel op Hadj Moussa\" 11:36 297",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/slot-dat-hij-een-sensatie-bij-feyenoord-is-geworden-heeft-me-niet-verrast"
+      "url": "https://www.fr12.nl/nieuws/ajax-kwetsbaar-op-linkerflank-alle-ballen-moeten-vandaag-wel-op-hadj-moussa"
     },
     {
-      "title": "MATCHDAY! Feyenoord wil negatieve reeks doorbreken tegen Ajax",
+      "title": "Van Bronckhorst: \"Wij gaan zeker vol op de aanval en Ajax onder druk zetten\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-wil-negatieve-reeks-doorbreken-tegen-ajax"
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-wij-gaan-zeker-vol-op-de-aanval-en-ajax-onder-druk-zetten"
     },
     {
-      "title": "Rigaux bedreigd tijdens transferperiode: ''Berichten die over je familie gaan''",
+      "title": "LIVE 14:30 | Feyenoord - Ajax",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/rigaux-bedreigd-tijdens-transferperiode-berichten-die-over-je-familie-gaan"
+      "url": "https://www.fr12.nl/nieuws/liveblog-de-kuip-is-klaar-voor-nieuwe-editie-van-feyenoord-ajax"
     },
     {
-      "title": "Oud-ploeggenoot blikt terug op moeilijke periode: ''Hadj Moussa dacht zelfs aan stoppen''",
+      "title": "El Ahmadi: \"Ik vind dat Targhalline onmisbaar is voor Feyenoord\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/oud-ploeggenoot-blikt-terug-op-moeilijke-periode-hadj-moussa-dacht-zelfs-aan-stoppen"
+      "url": "https://www.fr12.nl/nieuws/el-ahmadi-ik-vind-dat-targhalline-onmisbaar-is-voor-feyenoord"
     },
     {
-      "title": "Feyenoord-selectie massaal gesteund door supporters met gezang en fakkels",
+      "title": "Opstelling Feyenoord: Ferri terug in de basis voor Klassieker",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-selectie-massaal-gesteund-door-supporters-met-gezang-en-fakkels"
+      "url": "https://www.fr12.nl/nieuws/opstelling-feyenoord-ferri-terug-in-de-basis-voor-klassieker"
     },
     {
-      "title": "''Ik voorspel een overwinning van Feyenoord, anders kom ik Rotterdam niet meer binnen''",
+      "title": "Moder keert terug in wedstrijdselectie Feyenoord voor De Klassieker",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/ik-voorspel-een-overwinning-van-feyenoord-anders-kom-ik-rotterdam-niet-meer-binnen"
+      "url": "https://www.fr12.nl/nieuws/moder-keert-terug-in-wedstrijdselectie-feyenoord-voor-de-klassieker"
     },
     {
-      "title": "Stam blikt terug op Feyenoord: ''Met de kennis achteraf had ik er nooit moeten instappen''",
+      "title": "Van Wonderen: \"Het is mooi dat ze de kans krijgen om zich te ontwikkelen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/stam-blikt-terug-op-feyenoord-met-de-kennis-achteraf-had-ik-er-nooit-moeten-instappen"
+      "url": "https://www.fr12.nl/nieuws/van-wonderen-het-is-mooi-dat-ze-de-kans-krijgen-om-zich-te-ontwikkelen"
     },
     {
-      "title": "Rigaux: ''Naar de dagkoers van de emotie hoef je niet te veel te luisteren''",
+      "title": "Ajax kwetsbaar op linkerflank: \"Alle ballen moeten vandaag wel op Hadj Moussa\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/rigaux-houdt-vast-aan-eigen-beleid-naar-de-dagkoers-van-de-emotie-hoef-je-niet-te-veel-te-luisteren"
+      "url": "https://www.fr12.nl/nieuws/ajax-kwetsbaar-op-linkerflank-alle-ballen-moeten-vandaag-wel-op-hadj-moussa"
     }
   ],
-  "updated": "2026-11-29T03:57:22.662607+00:00"
+  "updated": "2026-11-29T13:12:10.238238+00:00"
 }
