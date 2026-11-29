@@ -152,48 +152,48 @@
     },
     {
       "position": 2,
-      "team": "AFC Ajax",
-      "played": 13,
-      "wins": 8,
-      "draws": 4,
-      "points": 28
+      "team": "FC Twente '65",
+      "played": 14,
+      "wins": 9,
+      "draws": 3,
+      "points": 30
     },
     {
       "position": 3,
-      "team": "FC Twente '65",
-      "played": 13,
+      "team": "AFC Ajax",
+      "played": 14,
+      "wins": 8,
+      "draws": 5,
+      "points": 29
+    },
+    {
+      "position": 4,
+      "team": "AZ",
+      "played": 14,
       "wins": 8,
       "draws": 3,
       "points": 27
     },
     {
-      "position": 4,
-      "team": "AZ",
-      "played": 13,
-      "wins": 8,
-      "draws": 2,
-      "points": 26
-    },
-    {
       "position": 5,
-      "team": "Feyenoord Rotterdam",
-      "played": 13,
-      "wins": 7,
-      "draws": 4,
-      "points": 25
+      "team": "SC Heerenveen",
+      "played": 14,
+      "wins": 8,
+      "draws": 3,
+      "points": 27
     },
     {
       "position": 6,
-      "team": "SC Heerenveen",
-      "played": 13,
+      "team": "Feyenoord Rotterdam",
+      "played": 14,
       "wins": 7,
-      "draws": 3,
-      "points": 24
+      "draws": 5,
+      "points": 26
     },
     {
       "position": 7,
       "team": "Fortuna Sittard",
-      "played": 13,
+      "played": 14,
       "wins": 6,
       "draws": 5,
       "points": 23
@@ -233,10 +233,10 @@
     {
       "position": 12,
       "team": "PEC Zwolle",
-      "played": 13,
+      "played": 14,
       "wins": 4,
-      "draws": 3,
-      "points": 15
+      "draws": 4,
+      "points": 16
     },
     {
       "position": 13,
@@ -249,7 +249,7 @@
     {
       "position": 14,
       "team": "NEC",
-      "played": 13,
+      "played": 14,
       "wins": 3,
       "draws": 5,
       "points": 14
@@ -289,65 +289,65 @@
   ],
   "fr12": [
     {
-      "title": "29 november 2026 LIVE 14:30 | Feyenoord - Ajax 14:01 329",
+      "title": "29 november 2026 Feyenoord verzuimt negatieve reeks te doorbreken tegen Ajax 16:36 982",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/liveblog-de-kuip-is-klaar-voor-nieuwe-editie-van-feyenoord-ajax"
+      "url": "https://www.fr12.nl/nieuws/feyenoord-verzuimt-negatieve-reeks-te-doorbreken-tegen-ajax"
     },
     {
-      "title": "29 november 2026 Opstelling Feyenoord: Ferri terug in de basis voor Klassieker 13:15 446",
+      "title": "29 november 2026 Domper voor Feyenoord: Zechiël valt uit met blessure 15:06 140",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/opstelling-feyenoord-ferri-terug-in-de-basis-voor-klassieker"
+      "url": "https://www.fr12.nl/nieuws/domper-voor-feyenoord-zechiel-valt-uit-met-blessure"
     },
     {
-      "title": "29 november 2026 Ajax kwetsbaar op linkerflank: \"Alle ballen moeten vandaag wel op Hadj Moussa\" 11:36 297",
+      "title": "29 november 2026 Trauner zingt nog laatste keer 'Overal waar jij gaat' in volle Kuip 14:29 28",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/ajax-kwetsbaar-op-linkerflank-alle-ballen-moeten-vandaag-wel-op-hadj-moussa"
+      "url": "https://www.fr12.nl/nieuws/trauner-zingt-nog-laatste-keer-overal-waar-jij-gaat-in-volle-kuip"
     },
     {
-      "title": "Van Bronckhorst: \"Wij gaan zeker vol op de aanval en Ajax onder druk zetten\"",
+      "title": "Stand Eredivisie: Feyenoord zakt verder weg naar de zesde plaats",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-wij-gaan-zeker-vol-op-de-aanval-en-ajax-onder-druk-zetten"
+      "url": "https://www.fr12.nl/nieuws/stand-eredivisie-feyenoord-zakt-verder-weg-naar-de-zesde-plaats"
     },
     {
-      "title": "LIVE 14:30 | Feyenoord - Ajax",
+      "title": "Hadj Moussa aan banden gelegd in De Klassieker: ''Het was niet zijn wedstrijd''",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/liveblog-de-kuip-is-klaar-voor-nieuwe-editie-van-feyenoord-ajax"
+      "url": "https://www.fr12.nl/nieuws/hadj-moussa-aan-banden-gelegd-in-de-klassieker-het-was-niet-zijn-wedstrijd"
     },
     {
-      "title": "El Ahmadi: \"Ik vind dat Targhalline onmisbaar is voor Feyenoord\"",
+      "title": "Van Bronckhorst: \"Hij zei dat Targhalline op zoek was naar een gele kaart\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/el-ahmadi-ik-vind-dat-targhalline-onmisbaar-is-voor-feyenoord"
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-hij-zei-dat-targhalline-op-zoek-was-naar-een-gele-kaart"
     },
     {
-      "title": "Opstelling Feyenoord: Ferri terug in de basis voor Klassieker",
+      "title": "El Ahmadi over Ferri: \"Dit is geen wild schot, maar technisch gewoon heel matig\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/opstelling-feyenoord-ferri-terug-in-de-basis-voor-klassieker"
+      "url": "https://www.fr12.nl/nieuws/el-ahmadi-over-ferri-dit-is-geen-wild-schot-maar-technisch-gewoon-heel-matig"
     },
     {
-      "title": "Moder keert terug in wedstrijdselectie Feyenoord voor De Klassieker",
+      "title": "Van den Elshout als vervanger van Zechiël: \"Je weet dat er veel gelopen zal worden\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/moder-keert-terug-in-wedstrijdselectie-feyenoord-voor-de-klassieker"
+      "url": "https://www.fr12.nl/nieuws/van-den-elshout-als-vervanger-van-zechiel-je-weet-dat-er-veel-gelopen-zal-worden"
     },
     {
-      "title": "Van Wonderen: \"Het is mooi dat ze de kans krijgen om zich te ontwikkelen\"",
+      "title": "Kraaijeveld geniet van duels: \"Ik heb daar niet zoveel last van\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-wonderen-het-is-mooi-dat-ze-de-kans-krijgen-om-zich-te-ontwikkelen"
+      "url": "https://www.fr12.nl/nieuws/kraaijeveld-geniet-van-duels-ik-heb-daar-niet-zoveel-last-van"
     },
     {
-      "title": "Ajax kwetsbaar op linkerflank: \"Alle ballen moeten vandaag wel op Hadj Moussa\"",
+      "title": "Van den Elshout lacht: \"Ik heb lange benen, dus kan wel een afstand overbruggen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/ajax-kwetsbaar-op-linkerflank-alle-ballen-moeten-vandaag-wel-op-hadj-moussa"
+      "url": "https://www.fr12.nl/nieuws/van-den-elshout-lacht-ik-heb-lange-benen-dus-kan-wel-een-afstand-overbruggen"
     }
   ],
-  "updated": "2026-11-29T13:12:10.238238+00:00"
+  "updated": "2026-11-29T21:20:52.906103+00:00"
 }
