@@ -4,8 +4,8 @@
       "date": "2026-12-05T15:30:00Z",
       "home": "Willem II Tilburg",
       "away": "Feyenoord Rotterdam",
-      "score": null,
-      "status": "TIMED"
+      "score": "1 - 0",
+      "status": "FINISHED"
     },
     {
       "date": "2026-12-13T13:30:00Z",
@@ -185,7 +185,7 @@
     {
       "position": 6,
       "team": "Feyenoord Rotterdam",
-      "played": 14,
+      "played": 15,
       "wins": 7,
       "draws": 5,
       "points": 26
@@ -216,6 +216,14 @@
     },
     {
       "position": 10,
+      "team": "NEC",
+      "played": 15,
+      "wins": 4,
+      "draws": 5,
+      "points": 17
+    },
+    {
+      "position": 11,
       "team": "Go Ahead Eagles",
       "played": 14,
       "wins": 4,
@@ -223,7 +231,7 @@
       "points": 17
     },
     {
-      "position": 11,
+      "position": 12,
       "team": "SBV Excelsior",
       "played": 14,
       "wins": 5,
@@ -231,7 +239,7 @@
       "points": 17
     },
     {
-      "position": 12,
+      "position": 13,
       "team": "PEC Zwolle",
       "played": 14,
       "wins": 4,
@@ -239,7 +247,7 @@
       "points": 16
     },
     {
-      "position": 13,
+      "position": 14,
       "team": "FC Utrecht",
       "played": 14,
       "wins": 4,
@@ -247,17 +255,9 @@
       "points": 15
     },
     {
-      "position": 14,
-      "team": "NEC",
-      "played": 14,
-      "wins": 3,
-      "draws": 5,
-      "points": 14
-    },
-    {
       "position": 15,
       "team": "Sparta Rotterdam",
-      "played": 14,
+      "played": 15,
       "wins": 3,
       "draws": 4,
       "points": 13
@@ -281,73 +281,73 @@
     {
       "position": 18,
       "team": "Willem II Tilburg",
-      "played": 14,
-      "wins": 0,
+      "played": 15,
+      "wins": 1,
       "draws": 4,
-      "points": 4
+      "points": 7
     }
   ],
   "fr12": [
     {
-      "title": "05 december 2026 MATCHDAY! Feyenoord op jacht naar broodnodige overwinning in Tilburg 00:00 363",
+      "title": "05 december 2026 Feyenoord evenaart negatief clubrecord na dramatisch optreden in Tilburg 18:22 1302",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-op-jacht-naar-broodnodige-overwinning-in-tilburg"
+      "url": "https://www.fr12.nl/nieuws/feyenoord-bereikt-nieuw-dieptepunt-met-nederlaag-tegen-hekkensluiter-willem-ii"
     },
     {
-      "title": "04 december 2026 Zechiël niet inzetbaar voor Feyenoord tegen Willem II 14:18 223",
+      "title": "05 december 2026 Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\" 18:58 448",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/zechiel-niet-inzetbaar-voor-feyenoord-tegen-willem-ii"
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-misschien-is-mijn-boodschap-niet-goed-aangekomen"
     },
     {
-      "title": "Feyenoord moet winnen in Tilburg om negatief clubrecord te voorkomen",
+      "title": "Steijn: \"We zitten in een enorme dip, zo kun je het wel noemen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-moet-winnen-in-tilburg-om-negatief-clubrecord-te-voorkomen"
+      "url": "https://www.fr12.nl/nieuws/steijn-we-zitten-in-een-enorme-dip-zo-kun-je-het-wel-noemen"
     },
     {
-      "title": "Kieft: \"De aanvoerdersband weegt als lood om zijn arm\"",
+      "title": "Vilhena profiteerde van de ruimtes: \"Ze wisten niet precies waar ze moesten lopen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/kieft-de-aanvoerdersband-weegt-als-lood-om-zijn-arm"
+      "url": "https://www.fr12.nl/nieuws/vilhena-profiteerde-van-de-ruimtes-ze-wisten-niet-precies-waar-ze-moesten-lopen"
     },
     {
-      "title": "Feyenoord begint aan eindsprint van 2026: dit is het schema in december",
+      "title": "Streppel: \"Er liggen echt veel ruimtes om tegen Feyenoord te voetballen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-begint-aan-eindsprint-van-2026-dit-is-het-schema-in-december"
+      "url": "https://www.fr12.nl/nieuws/streppel-er-liggen-echt-veel-ruimtes-om-tegen-feyenoord-te-voetballen"
     },
     {
-      "title": "\"Ik vind wel dat Feyenoord daar beter op kan reageren door hem eerder te brengen\"",
+      "title": "Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/ik-vind-wel-dat-feyenoord-daar-beter-op-kan-reageren-door-hem-eerder-te-brengen"
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-misschien-is-mijn-boodschap-niet-goed-aangekomen"
     },
     {
-      "title": "MATCHDAY! Feyenoord op jacht naar broodnodige overwinning in Tilburg",
+      "title": "Steijn: \"De keeper doet het goed, maar hij moet gewoon tegendraads hangen\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-op-jacht-naar-broodnodige-overwinning-in-tilburg"
+      "url": "https://www.fr12.nl/nieuws/steijn-de-keeper-doet-het-goed-maar-hij-moet-gewoon-tegendraads-hangen"
     },
     {
-      "title": "Zurab Amirian presenteert zich als Head of Academy Football bij Feyenoord",
+      "title": "Van Persie: \"Het is beter om even niks te zeggen na zo'n wedstrijd\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/amirian-presenteert-zich-als-head-of-academy-football-bij-feyenoord"
+      "url": "https://www.fr12.nl/nieuws/van-persie-het-is-beter-om-even-niks-te-zeggen-na-zon-wedstrijd"
     },
     {
-      "title": "Streppel: \"Dat moet ook tegen Feyenoord, al zullen zij meer de overhand hebben\"",
+      "title": "Beoordeel de spelers van Feyenoord na blamage tegen Willem II",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/streppel-dat-moet-ook-tegen-feyenoord-al-zullen-zij-meer-de-overhand-hebben"
+      "url": "https://www.fr12.nl/nieuws/beoordeel-de-spelers-van-feyenoord-na-blamage-tegen-willem-ii"
     },
     {
-      "title": "Vermoedelijke opstelling Feyenoord: meerdere opties om Zechiël te vervangen",
+      "title": "Valente: \"Waar het aan ligt? Zal scherpte zijn, rust voor de goal of kwaliteit\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-feyenoord-meerdere-opties-om-zechiel-te-vervangen"
+      "url": "https://www.fr12.nl/nieuws/valente-waar-het-aan-ligt-zal-scherpte-zijn-rust-voor-de-goal-of-kwaliteit"
     }
   ],
-  "updated": "2026-12-05T09:50:06.210939+00:00"
+  "updated": "2026-12-05T18:42:47.056186+00:00"
 }
