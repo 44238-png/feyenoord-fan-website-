@@ -145,10 +145,10 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 14,
-      "wins": 10,
+      "played": 15,
+      "wins": 11,
       "draws": 2,
-      "points": 32
+      "points": 35
     },
     {
       "position": 2,
@@ -169,7 +169,7 @@
     {
       "position": 4,
       "team": "AZ",
-      "played": 14,
+      "played": 15,
       "wins": 8,
       "draws": 3,
       "points": 27
@@ -193,10 +193,10 @@
     {
       "position": 7,
       "team": "Fortuna Sittard",
-      "played": 14,
+      "played": 15,
       "wins": 6,
-      "draws": 5,
-      "points": 23
+      "draws": 6,
+      "points": 24
     },
     {
       "position": 8,
@@ -232,19 +232,19 @@
     },
     {
       "position": 12,
+      "team": "PEC Zwolle",
+      "played": 15,
+      "wins": 4,
+      "draws": 5,
+      "points": 17
+    },
+    {
+      "position": 13,
       "team": "SBV Excelsior",
       "played": 14,
       "wins": 5,
       "draws": 2,
       "points": 17
-    },
-    {
-      "position": 13,
-      "team": "PEC Zwolle",
-      "played": 14,
-      "wins": 4,
-      "draws": 4,
-      "points": 16
     },
     {
       "position": 14,
@@ -289,16 +289,34 @@
   ],
   "fr12": [
     {
-      "title": "05 december 2026 Feyenoord evenaart negatief clubrecord na dramatisch optreden in Tilburg 18:22 1302",
+      "title": "05 december 2026 Feyenoord evenaart negatief clubrecord na dramatisch optreden in Tilburg 18:22 1584",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-bereikt-nieuw-dieptepunt-met-nederlaag-tegen-hekkensluiter-willem-ii"
     },
     {
-      "title": "05 december 2026 Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\" 18:58 448",
+      "title": "05 december 2026 Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\" 18:58 615",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/van-bronckhorst-misschien-is-mijn-boodschap-niet-goed-aangekomen"
+    },
+    {
+      "title": "\"Dan denk ik dat ze een donderspeech hebben gehad en gebeurt er eigenlijk niets\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/dan-denk-ik-dat-ze-een-donderspeech-hebben-gehad-en-gebeurt-er-eigenlijk-niets"
+    },
+    {
+      "title": "Smalle selectie geen excuus voor Van Bronckhorst: \"Mijn taak om die te verbeteren\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/smalle-selectie-geen-excuus-voor-van-bronckhorst-mijn-taak-om-die-te-verbeteren"
+    },
+    {
+      "title": "Van Bronckhorst kijkt naar zichzelf: \"Als ze zo beginnen, is dat niet goed genoeg\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-kijkt-naar-zichzelf-als-ze-zo-beginnen-is-dat-niet-goed-genoeg"
     },
     {
       "title": "Steijn: \"We zitten in een enorme dip, zo kun je het wel noemen\"",
@@ -329,25 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/steijn-de-keeper-doet-het-goed-maar-hij-moet-gewoon-tegendraads-hangen"
-    },
-    {
-      "title": "Van Persie: \"Het is beter om even niks te zeggen na zo'n wedstrijd\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-persie-het-is-beter-om-even-niks-te-zeggen-na-zon-wedstrijd"
-    },
-    {
-      "title": "Beoordeel de spelers van Feyenoord na blamage tegen Willem II",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/beoordeel-de-spelers-van-feyenoord-na-blamage-tegen-willem-ii"
-    },
-    {
-      "title": "Valente: \"Waar het aan ligt? Zal scherpte zijn, rust voor de goal of kwaliteit\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/valente-waar-het-aan-ligt-zal-scherpte-zijn-rust-voor-de-goal-of-kwaliteit"
     }
   ],
-  "updated": "2026-12-05T18:42:47.056186+00:00"
+  "updated": "2026-12-06T00:37:01.483256+00:00"
 }
