@@ -152,32 +152,32 @@
     },
     {
       "position": 2,
+      "team": "AFC Ajax",
+      "played": 15,
+      "wins": 9,
+      "draws": 5,
+      "points": 32
+    },
+    {
+      "position": 3,
       "team": "FC Twente '65",
-      "played": 14,
+      "played": 15,
       "wins": 9,
       "draws": 3,
       "points": 30
     },
     {
-      "position": 3,
-      "team": "AFC Ajax",
-      "played": 14,
-      "wins": 8,
-      "draws": 5,
-      "points": 29
-    },
-    {
       "position": 4,
-      "team": "AZ",
+      "team": "SC Heerenveen",
       "played": 15,
-      "wins": 8,
+      "wins": 9,
       "draws": 3,
-      "points": 27
+      "points": 30
     },
     {
       "position": 5,
-      "team": "SC Heerenveen",
-      "played": 14,
+      "team": "AZ",
+      "played": 15,
       "wins": 8,
       "draws": 3,
       "points": 27
@@ -200,14 +200,22 @@
     },
     {
       "position": 8,
+      "team": "Go Ahead Eagles",
+      "played": 15,
+      "wins": 5,
+      "draws": 5,
+      "points": 20
+    },
+    {
+      "position": 9,
       "team": "SC Cambuur-Leeuwarden",
-      "played": 14,
+      "played": 15,
       "wins": 5,
       "draws": 4,
       "points": 19
     },
     {
-      "position": 9,
+      "position": 10,
       "team": "FC Groningen",
       "played": 15,
       "wins": 4,
@@ -215,17 +223,9 @@
       "points": 17
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "NEC",
       "played": 15,
-      "wins": 4,
-      "draws": 5,
-      "points": 17
-    },
-    {
-      "position": 11,
-      "team": "Go Ahead Eagles",
-      "played": 14,
       "wins": 4,
       "draws": 5,
       "points": 17
@@ -249,7 +249,7 @@
     {
       "position": 14,
       "team": "FC Utrecht",
-      "played": 14,
+      "played": 15,
       "wins": 4,
       "draws": 3,
       "points": 15
@@ -289,16 +289,40 @@
   ],
   "fr12": [
     {
-      "title": "05 december 2026 Feyenoord evenaart negatief clubrecord na dramatisch optreden in Tilburg 18:22 1610",
+      "title": "06 december 2026 ''Dit was de gênantste wanprestatie sinds die ene beruchte RKC-uitwedstrijd'' 06:50 545",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-bereikt-nieuw-dieptepunt-met-nederlaag-tegen-hekkensluiter-willem-ii"
+      "url": "https://www.fr12.nl/nieuws/dit-was-de-genantste-wanprestatie-sinds-die-ene-beruchte-rkc-uitwedstrijd"
     },
     {
-      "title": "05 december 2026 Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\" 18:58 625",
+      "title": "05 december 2026 Van Bronckhorst: \"Misschien is mijn boodschap niet goed aangekomen\" 18:58 665",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/van-bronckhorst-misschien-is-mijn-boodschap-niet-goed-aangekomen"
+    },
+    {
+      "title": "Stand Eredivisie: Feyenoord blijft zesde, gat met PSV groeit naar negen punten",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/stand-eredivisie-feyenoord-blijft-zesde-gat-met-psv-groeit-naar-negen-punten"
+    },
+    {
+      "title": "Kraay jr.: ''St. Juste wordt enorm gemist bij Feyenoord''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/kraay-jr-st-juste-wordt-enorm-gemist-bij-feyenoord"
+    },
+    {
+      "title": "Gebrek aan tempo: ''Ik kan me bijvoorbeeld ook kapot ergeren aan Kastenmeier''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/gebrek-aan-tempo-ik-kan-me-bijvoorbeeld-ook-kapot-ergeren-aan-kastenmeier"
+    },
+    {
+      "title": "Feyenoord onderaan vormranglijst met slechts twee punten uit vijf duels",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-evenaart-negatief-clubrecord-en-is-hekkensluiter-op-vormranglijst"
     },
     {
       "title": "Kan Van Bronckhorst het tij nog keren? ''Niemand weet echt het antwoord''",
@@ -323,31 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/dan-denk-ik-dat-ze-een-donderspeech-hebben-gehad-en-gebeurt-er-eigenlijk-niets"
-    },
-    {
-      "title": "Smalle selectie geen excuus voor Van Bronckhorst: \"Mijn taak om die te verbeteren\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/smalle-selectie-geen-excuus-voor-van-bronckhorst-mijn-taak-om-die-te-verbeteren"
-    },
-    {
-      "title": "Van Bronckhorst kijkt naar zichzelf: \"Als ze zo beginnen, is dat niet goed genoeg\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-kijkt-naar-zichzelf-als-ze-zo-beginnen-is-dat-niet-goed-genoeg"
-    },
-    {
-      "title": "Steijn: \"We zitten in een enorme dip, zo kun je het wel noemen\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/steijn-we-zitten-in-een-enorme-dip-zo-kun-je-het-wel-noemen"
-    },
-    {
-      "title": "Vilhena profiteerde van de ruimtes: \"Ze wisten niet precies waar ze moesten lopen\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/vilhena-profiteerde-van-de-ruimtes-ze-wisten-niet-precies-waar-ze-moesten-lopen"
     }
   ],
-  "updated": "2026-12-06T08:15:25.934627+00:00"
+  "updated": "2026-12-06T17:24:35.802817+00:00"
 }
