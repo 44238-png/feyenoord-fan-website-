@@ -152,6 +152,14 @@
     },
     {
       "position": 2,
+      "team": "SC Heerenveen",
+      "played": 16,
+      "wins": 10,
+      "draws": 3,
+      "points": 33
+    },
+    {
+      "position": 3,
       "team": "AFC Ajax",
       "played": 15,
       "wins": 9,
@@ -159,16 +167,8 @@
       "points": 32
     },
     {
-      "position": 3,
-      "team": "FC Twente '65",
-      "played": 15,
-      "wins": 9,
-      "draws": 3,
-      "points": 30
-    },
-    {
       "position": 4,
-      "team": "SC Heerenveen",
+      "team": "FC Twente '65",
       "played": 15,
       "wins": 9,
       "draws": 3,
@@ -193,7 +193,7 @@
     {
       "position": 7,
       "team": "Fortuna Sittard",
-      "played": 15,
+      "played": 16,
       "wins": 6,
       "draws": 6,
       "points": 24
@@ -201,13 +201,21 @@
     {
       "position": 8,
       "team": "Go Ahead Eagles",
-      "played": 15,
+      "played": 16,
       "wins": 5,
       "draws": 5,
       "points": 20
     },
     {
       "position": 9,
+      "team": "SBV Excelsior",
+      "played": 15,
+      "wins": 6,
+      "draws": 2,
+      "points": 20
+    },
+    {
+      "position": 10,
       "team": "SC Cambuur-Leeuwarden",
       "played": 15,
       "wins": 5,
@@ -215,7 +223,15 @@
       "points": 19
     },
     {
-      "position": 10,
+      "position": 11,
+      "team": "FC Utrecht",
+      "played": 16,
+      "wins": 5,
+      "draws": 3,
+      "points": 18
+    },
+    {
+      "position": 12,
       "team": "FC Groningen",
       "played": 15,
       "wins": 4,
@@ -223,7 +239,7 @@
       "points": 17
     },
     {
-      "position": 11,
+      "position": 13,
       "team": "NEC",
       "played": 15,
       "wins": 4,
@@ -231,28 +247,12 @@
       "points": 17
     },
     {
-      "position": 12,
+      "position": 14,
       "team": "PEC Zwolle",
-      "played": 15,
+      "played": 16,
       "wins": 4,
       "draws": 5,
       "points": 17
-    },
-    {
-      "position": 13,
-      "team": "SBV Excelsior",
-      "played": 14,
-      "wins": 5,
-      "draws": 2,
-      "points": 17
-    },
-    {
-      "position": 14,
-      "team": "FC Utrecht",
-      "played": 15,
-      "wins": 4,
-      "draws": 3,
-      "points": 15
     },
     {
       "position": 15,
@@ -289,16 +289,28 @@
   ],
   "fr12": [
     {
-      "title": "11 december 2026 Van Bronckhorst voelt steun vanuit directie: \"Dat geeft mij kracht om door te gaan\" 14:51 381",
+      "title": "11 december 2026 Vermoedelijke opstelling Feyenoord: meerdere vraagtekens richting FC Groningen 20:00 1248",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-voelt-steun-vanuit-directie-dat-geeft-mij-kracht-om-door-te-gaan"
+      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-feyenoord-meerdere-vraagtekens-richting-fc-groningen"
     },
     {
-      "title": "10 december 2026 ''De selectie van Feyenoord is gewoon te jong voor een topclub'' 11:52 940",
+      "title": "11 december 2026 Hadj Moussa weer beschikbaar voor uitduel tegen FC Groningen 14:26 78",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/de-selectie-van-feyenoord-is-gewoon-te-jong-voor-een-topclub"
+      "url": "https://www.fr12.nl/nieuws/hadj-moussa-weer-beschikbaar-voor-uitduel-tegen-fc-groningen"
+    },
+    {
+      "title": "Van Bergen op zijn hoede voor Valente: ''Daar geloven we niks van''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/van-bergen-op-zijn-hoede-voor-valente-daar-geloven-we-niks-van"
+    },
+    {
+      "title": "\"Het is hard werken en vechten, maar kwalitatief is het niet goed genoeg\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/het-is-hard-werken-en-vechten-maar-kwalitatief-is-het-niet-goed-genoeg"
     },
     {
       "title": "Vermoedelijke opstelling Feyenoord: meerdere vraagtekens richting FC Groningen",
@@ -335,19 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/hadj-moussa-weer-beschikbaar-voor-uitduel-tegen-fc-groningen"
-    },
-    {
-      "title": "Nieuwkoop en Zinhagel werken op trainingsveld aan rentree bij Feyenoord",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/nieuwkoop-en-zinhagel-werken-op-trainingsveld-aan-rentree-bij-feyenoord"
-    },
-    {
-      "title": "Van Bronckhorst geeft vanmiddag persconferentie richting FC Groningen-uit",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-geeft-vanmiddag-persconferentie-richting-fc-groningen-uit"
     }
   ],
-  "updated": "2026-12-12T04:34:03.555025+00:00"
+  "updated": "2026-12-12T20:11:24.517535+00:00"
 }
