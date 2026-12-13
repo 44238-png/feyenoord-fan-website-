@@ -200,18 +200,18 @@
     },
     {
       "position": 8,
-      "team": "Go Ahead Eagles",
-      "played": 16,
-      "wins": 5,
-      "draws": 5,
-      "points": 20
-    },
-    {
-      "position": 9,
       "team": "SBV Excelsior",
       "played": 15,
       "wins": 6,
       "draws": 2,
+      "points": 20
+    },
+    {
+      "position": 9,
+      "team": "Go Ahead Eagles",
+      "played": 16,
+      "wins": 5,
+      "draws": 5,
       "points": 20
     },
     {
@@ -289,16 +289,22 @@
   ],
   "fr12": [
     {
-      "title": "11 december 2026 Vermoedelijke opstelling Feyenoord: meerdere vraagtekens richting FC Groningen 20:00 1248",
+      "title": "13 december 2026 MATCHDAY! Feyenoord moet einde maken aan historisch slechte reeks 00:00 342",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-feyenoord-meerdere-vraagtekens-richting-fc-groningen"
+      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-moet-einde-maken-aan-historisch-slechte-reeks"
     },
     {
-      "title": "11 december 2026 Hadj Moussa weer beschikbaar voor uitduel tegen FC Groningen 14:26 78",
+      "title": "Valente kan uitgerekend tegen FC Groningen bijzondere mijlpaal bereiken",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/hadj-moussa-weer-beschikbaar-voor-uitduel-tegen-fc-groningen"
+      "url": "https://www.fr12.nl/nieuws/valente-kan-uitgerekend-tegen-fc-groningen-bijzondere-mijlpaal-bereiken"
+    },
+    {
+      "title": "MATCHDAY! Feyenoord moet einde maken aan historisch slechte reeks",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-moet-einde-maken-aan-historisch-slechte-reeks"
     },
     {
       "title": "Van Bergen op zijn hoede voor Valente: ''Daar geloven we niks van''",
@@ -341,13 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/van-bronckhorst-als-je-zoveel-wedstrijden-niet-wint-valt-het-steeds-zwaarder"
-    },
-    {
-      "title": "Hadj Moussa weer beschikbaar voor uitduel tegen FC Groningen",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/hadj-moussa-weer-beschikbaar-voor-uitduel-tegen-fc-groningen"
     }
   ],
-  "updated": "2026-12-12T20:11:24.517535+00:00"
+  "updated": "2026-12-13T08:40:52.620017+00:00"
 }
