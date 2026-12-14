@@ -11,8 +11,8 @@
       "date": "2026-12-13T13:30:00Z",
       "home": "FC Groningen",
       "away": "Feyenoord Rotterdam",
-      "score": null,
-      "status": "TIMED"
+      "score": "6 - 5",
+      "status": "FINISHED"
     },
     {
       "date": "2026-12-20T13:30:00Z",
@@ -145,26 +145,26 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 15,
-      "wins": 11,
+      "played": 16,
+      "wins": 12,
       "draws": 2,
-      "points": 35
+      "points": 38
     },
     {
       "position": 2,
+      "team": "AFC Ajax",
+      "played": 16,
+      "wins": 10,
+      "draws": 5,
+      "points": 35
+    },
+    {
+      "position": 3,
       "team": "SC Heerenveen",
       "played": 16,
       "wins": 10,
       "draws": 3,
       "points": 33
-    },
-    {
-      "position": 3,
-      "team": "AFC Ajax",
-      "played": 15,
-      "wins": 9,
-      "draws": 5,
-      "points": 32
     },
     {
       "position": 4,
@@ -177,7 +177,7 @@
     {
       "position": 5,
       "team": "AZ",
-      "played": 15,
+      "played": 16,
       "wins": 8,
       "draws": 3,
       "points": 27
@@ -185,7 +185,7 @@
     {
       "position": 6,
       "team": "Feyenoord Rotterdam",
-      "played": 15,
+      "played": 16,
       "wins": 7,
       "draws": 5,
       "points": 26
@@ -200,15 +200,15 @@
     },
     {
       "position": 8,
-      "team": "SBV Excelsior",
-      "played": 15,
-      "wins": 6,
-      "draws": 2,
+      "team": "FC Groningen",
+      "played": 16,
+      "wins": 5,
+      "draws": 5,
       "points": 20
     },
     {
       "position": 9,
-      "team": "Go Ahead Eagles",
+      "team": "NEC",
       "played": 16,
       "wins": 5,
       "draws": 5,
@@ -216,35 +216,35 @@
     },
     {
       "position": 10,
-      "team": "SC Cambuur-Leeuwarden",
+      "team": "SBV Excelsior",
       "played": 15,
+      "wins": 6,
+      "draws": 2,
+      "points": 20
+    },
+    {
+      "position": 11,
+      "team": "Go Ahead Eagles",
+      "played": 16,
+      "wins": 5,
+      "draws": 5,
+      "points": 20
+    },
+    {
+      "position": 12,
+      "team": "SC Cambuur-Leeuwarden",
+      "played": 16,
       "wins": 5,
       "draws": 4,
       "points": 19
     },
     {
-      "position": 11,
+      "position": 13,
       "team": "FC Utrecht",
       "played": 16,
       "wins": 5,
       "draws": 3,
       "points": 18
-    },
-    {
-      "position": 12,
-      "team": "FC Groningen",
-      "played": 15,
-      "wins": 4,
-      "draws": 5,
-      "points": 17
-    },
-    {
-      "position": 13,
-      "team": "NEC",
-      "played": 15,
-      "wins": 4,
-      "draws": 5,
-      "points": 17
     },
     {
       "position": 14,
@@ -265,7 +265,7 @@
     {
       "position": 16,
       "team": "Telstar 1963",
-      "played": 15,
+      "played": 16,
       "wins": 2,
       "draws": 5,
       "points": 11
@@ -273,81 +273,81 @@
     {
       "position": 17,
       "team": "ADO Den Haag",
-      "played": 14,
+      "played": 15,
       "wins": 2,
-      "draws": 3,
-      "points": 9
+      "draws": 4,
+      "points": 10
     },
     {
       "position": 18,
       "team": "Willem II Tilburg",
-      "played": 15,
+      "played": 16,
       "wins": 1,
-      "draws": 4,
-      "points": 7
+      "draws": 5,
+      "points": 8
     }
   ],
   "fr12": [
     {
-      "title": "13 december 2026 MATCHDAY! Feyenoord moet einde maken aan historisch slechte reeks 00:00 342",
+      "title": "13 december 2026 Ontevreden Feyenoord-supporters wachten spelersbus op bij trainingscomplex 20:55 2970",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-moet-einde-maken-aan-historisch-slechte-reeks"
+      "url": "https://www.fr12.nl/nieuws/ontevreden-feyenoord-supporters-wachten-spelersbus-op-bij-trainingscomplex"
     },
     {
-      "title": "Valente kan uitgerekend tegen FC Groningen bijzondere mijlpaal bereiken",
+      "title": "13 december 2026 El Ahmadi kritisch op gedrag Valente na wissel: \"Dit is voor mij aanvoerderonwaardig\" 16:43 737",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/valente-kan-uitgerekend-tegen-fc-groningen-bijzondere-mijlpaal-bereiken"
+      "url": "https://www.fr12.nl/nieuws/el-ahmadi-kritisch-op-gedrag-valente-na-wissel-dit-is-voor-mij-aanvoerderonwaardig"
     },
     {
-      "title": "MATCHDAY! Feyenoord moet einde maken aan historisch slechte reeks",
+      "title": "13 december 2026 \"Ik heb me laten vertellen dat er in de winterstop verkocht moet worden\" 14:11 364",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-moet-einde-maken-aan-historisch-slechte-reeks"
+      "url": "https://www.fr12.nl/nieuws/ik-heb-me-laten-vertellen-dat-er-in-de-winterstop-verkocht-moet-worden"
     },
     {
-      "title": "Van Bergen op zijn hoede voor Valente: ''Daar geloven we niks van''",
+      "title": "ESPN meldt gerucht over mogelijke persconferentie bij Feyenoord",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bergen-op-zijn-hoede-voor-valente-daar-geloven-we-niks-van"
+      "url": "https://www.fr12.nl/nieuws/espn-meldt-gerucht-over-mogelijke-persconferentie-bij-feyenoord"
     },
     {
-      "title": "\"Het is hard werken en vechten, maar kwalitatief is het niet goed genoeg\"",
+      "title": "Ontevreden Feyenoord-supporters wachten spelersbus op bij trainingscomplex",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/het-is-hard-werken-en-vechten-maar-kwalitatief-is-het-niet-goed-genoeg"
+      "url": "https://www.fr12.nl/nieuws/ontevreden-feyenoord-supporters-wachten-spelersbus-op-bij-trainingscomplex"
     },
     {
-      "title": "Vermoedelijke opstelling Feyenoord: meerdere vraagtekens richting FC Groningen",
+      "title": "Kramer legt schuld bij spelers Feyenoord: ''Oprotten, zo werkt het niet''",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-feyenoord-meerdere-vraagtekens-richting-fc-groningen"
+      "url": "https://www.fr12.nl/nieuws/kramer-legt-schuld-bij-spelers-feyenoord-oprotten-zo-werkt-het-niet"
     },
     {
-      "title": "Lukkien waakt voor Feyenoord: \"Ik zie een ploeg met goede voetballers\"",
+      "title": "Vertrek Van Bronckhorst lijkt onvermijdelijk: ''Diep van binnen weet hij dat het klaar is''",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/lukkien-waakt-voor-feyenoord-ik-zie-een-ploeg-met-goede-voetballers"
+      "url": "https://www.fr12.nl/nieuws/vertrek-van-bronckhorst-lijkt-onvermijdelijk-diep-van-binnen-weet-hij-dat-het-klaar-is"
     },
     {
-      "title": "De Wolf kijkt uit naar GVVV: \"Daar is deze generatie spelers ook aan gewend\"",
+      "title": "Driessen haalt uit: ''Hij steekt Van Bronckhorst een mes in de rug''",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/de-wolf-kijkt-uit-naar-gvvv-daar-is-deze-generatie-spelers-ook-aan-gewend"
+      "url": "https://www.fr12.nl/nieuws/driessen-haalt-uit-hij-steekt-van-bronckhorst-een-mes-in-de-rug"
     },
     {
-      "title": "Van Bronckhorst voelt steun vanuit directie: \"Dat geeft mij kracht om door te gaan\"",
+      "title": "Stand Eredivisie: Feyenoord blijft ondanks nederlaag op zesde plaats",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-voelt-steun-vanuit-directie-dat-geeft-mij-kracht-om-door-te-gaan"
+      "url": "https://www.fr12.nl/nieuws/stand-eredivisie-feyenoord-blijft-ondanks-nederlaag-op-zesde-plaats"
     },
     {
-      "title": "Van Bronckhorst: \"Als je zoveel wedstrijden niet wint, valt het steeds zwaarder\"",
+      "title": "Van Bronckhorst: \"Ik ben verantwoordelijk en dus neemt de druk steeds meer toe\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-als-je-zoveel-wedstrijden-niet-wint-valt-het-steeds-zwaarder"
+      "url": "https://www.fr12.nl/nieuws/van-bronckhorst-ik-ben-verantwoordelijk-en-dus-neemt-de-druk-steeds-meer-toe"
     }
   ],
-  "updated": "2026-12-13T08:40:52.620017+00:00"
+  "updated": "2026-12-14T00:11:22.001640+00:00"
 }
