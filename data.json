@@ -256,19 +256,19 @@
     },
     {
       "position": 15,
+      "team": "Telstar 1963",
+      "played": 17,
+      "wins": 3,
+      "draws": 5,
+      "points": 14
+    },
+    {
+      "position": 16,
       "team": "Sparta Rotterdam",
       "played": 15,
       "wins": 3,
       "draws": 4,
       "points": 13
-    },
-    {
-      "position": 16,
-      "team": "Telstar 1963",
-      "played": 16,
-      "wins": 2,
-      "draws": 5,
-      "points": 11
     },
     {
       "position": 17,
@@ -281,7 +281,7 @@
     {
       "position": 18,
       "team": "Willem II Tilburg",
-      "played": 16,
+      "played": 17,
       "wins": 1,
       "draws": 5,
       "points": 8
@@ -289,16 +289,34 @@
   ],
   "fr12": [
     {
-      "title": "18 december 2026 Hadj Moussa inzetbaar tegen FC Twente; Valente en Borges twijfelgevallen 14:19 157",
+      "title": "18 december 2026 Hadj Moussa inzetbaar tegen FC Twente; Valente en Borges twijfelgevallen 14:19 166",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/hadj-moussa-inzetbaar-tegen-fc-twente-valente-en-borges-twijfelgevallen"
     },
     {
-      "title": "18 december 2026 Feyenoord en Ajax treffen elkaar vroeg op de avond in bekertoernooi 10:03 108",
+      "title": "18 december 2026 Feyenoord en Ajax treffen elkaar vroeg op de avond in bekertoernooi 10:03 109",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-en-ajax-treffen-elkaar-vroeg-op-de-avond-in-bekertoernooi"
+    },
+    {
+      "title": "UEFA schorst Neijenhuis voor drie wedstrijden na rode kaart",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/uefa-schorst-neijenhuis-voor-drie-wedstrijden-na-rode-kaart"
+    },
+    {
+      "title": "Feyenoord pakt uit met winters voorprogramma tegen FC Twente",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-pakt-uit-met-winters-voorprogramma-tegen-fc-twente"
+    },
+    {
+      "title": "Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
     },
     {
       "title": "Rigaux krijgt advies: \"Ik vind Koeman een uitstekende keuze\"",
@@ -329,25 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/hulshoff-met-vertrouwen-richting-zondag-drie-uit-drie-dus-laten-we-dat-zo-houden"
-    },
-    {
-      "title": "Hadj Moussa inzetbaar tegen FC Twente; Valente en Borges twijfelgevallen",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/hadj-moussa-inzetbaar-tegen-fc-twente-valente-en-borges-twijfelgevallen"
-    },
-    {
-      "title": "FC Twente komt met opsteker richting De Kuip: \"Waarom zouden we bang zijn?\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/fc-twente-komt-met-opsteker-richting-de-kuip-waarom-zouden-we-bang-zijn"
-    },
-    {
-      "title": "Oud-collega vol vertrouwen in Rigaux: ''Hij komt met een goede trainer''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/oud-collega-vol-vertrouwen-in-rigaux-hij-komt-met-een-goede-trainer"
     }
   ],
-  "updated": "2026-12-18T17:51:17.114504+00:00"
+  "updated": "2026-12-18T21:47:48.283186+00:00"
 }
