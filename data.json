@@ -161,10 +161,10 @@
     {
       "position": 3,
       "team": "SC Heerenveen",
-      "played": 16,
+      "played": 17,
       "wins": 10,
-      "draws": 3,
-      "points": 33
+      "draws": 4,
+      "points": 34
     },
     {
       "position": 4,
@@ -193,7 +193,7 @@
     {
       "position": 7,
       "team": "Fortuna Sittard",
-      "played": 16,
+      "played": 17,
       "wins": 6,
       "draws": 6,
       "points": 24
@@ -241,10 +241,10 @@
     {
       "position": 13,
       "team": "FC Utrecht",
-      "played": 16,
+      "played": 17,
       "wins": 5,
-      "draws": 3,
-      "points": 18
+      "draws": 4,
+      "points": 19
     },
     {
       "position": 14,
@@ -256,19 +256,19 @@
     },
     {
       "position": 15,
+      "team": "Sparta Rotterdam",
+      "played": 16,
+      "wins": 4,
+      "draws": 4,
+      "points": 16
+    },
+    {
+      "position": 16,
       "team": "Telstar 1963",
       "played": 17,
       "wins": 3,
       "draws": 5,
       "points": 14
-    },
-    {
-      "position": 16,
-      "team": "Sparta Rotterdam",
-      "played": 15,
-      "wins": 3,
-      "draws": 4,
-      "points": 13
     },
     {
       "position": 17,
@@ -289,22 +289,34 @@
   ],
   "fr12": [
     {
-      "title": "18 december 2026 Read: ''Natuurlijk heb ik Valente gesproken over wat er precies is gebeurd'' 15:18 304",
+      "title": "18 december 2026 Rigaux krijgt advies: \"Ik vind Koeman een uitstekende keuze\" 17:07 770",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/read-trots-op-aanvoerderschap-ik-moet-gewoon-mijn-ding-blijven-doen"
+      "url": "https://www.fr12.nl/nieuws/rigaux-krijgt-advies-ik-vind-koeman-een-uitstekende-keuze"
     },
     {
-      "title": "18 december 2026 Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank 18:59 191",
+      "title": "18 december 2026 Feyenoord pakt uit met winters voorprogramma tegen FC Twente 19:18 856",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-pakt-uit-met-winters-voorprogramma-tegen-fc-twente"
+    },
+    {
+      "title": "18 december 2026 Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank 18:59 197",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
     },
     {
-      "title": "18 december 2026 Rigaux krijgt advies: \"Ik vind Koeman een uitstekende keuze\" 17:07 737",
+      "title": "Buijs reageert op Feyenoord-geruchten: ''Dan moet Feyenoord zich melden''",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/rigaux-krijgt-advies-ik-vind-koeman-een-uitstekende-keuze"
+      "url": "https://www.fr12.nl/nieuws/buijs-reageert-op-feyenoord-geruchten-dan-moet-feyenoord-zich-melden"
+    },
+    {
+      "title": "Feyenoord domineert Eredivisie Top 1000: deze spelers staan het hoogst",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-domineert-eredivisie-top-1000-deze-spelers-staan-het-hoogst"
     },
     {
       "title": "Feyenoord-huurling Sliti maakt indruk: ''Het lijkt wel alsof je het over Messi hebt''",
@@ -335,19 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/uefa-schorst-neijenhuis-voor-drie-wedstrijden-na-rode-kaart"
-    },
-    {
-      "title": "Feyenoord pakt uit met winters voorprogramma tegen FC Twente",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-pakt-uit-met-winters-voorprogramma-tegen-fc-twente"
-    },
-    {
-      "title": "Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
     }
   ],
-  "updated": "2026-12-19T17:19:22.147906+00:00"
+  "updated": "2026-12-19T20:27:18.979932+00:00"
 }
