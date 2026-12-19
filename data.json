@@ -177,10 +177,10 @@
     {
       "position": 5,
       "team": "AZ",
-      "played": 16,
-      "wins": 8,
+      "played": 17,
+      "wins": 9,
       "draws": 3,
-      "points": 27
+      "points": 30
     },
     {
       "position": 6,
@@ -216,18 +216,18 @@
     },
     {
       "position": 10,
-      "team": "SBV Excelsior",
-      "played": 15,
-      "wins": 6,
-      "draws": 2,
-      "points": 20
-    },
-    {
-      "position": 11,
       "team": "Go Ahead Eagles",
       "played": 16,
       "wins": 5,
       "draws": 5,
+      "points": 20
+    },
+    {
+      "position": 11,
+      "team": "SBV Excelsior",
+      "played": 16,
+      "wins": 6,
+      "draws": 2,
       "points": 20
     },
     {
@@ -289,16 +289,28 @@
   ],
   "fr12": [
     {
-      "title": "18 december 2026 Read: ''Natuurlijk heb ik Valente gesproken over wat er precies is gebeurd'' 15:18 296",
+      "title": "18 december 2026 Read: ''Natuurlijk heb ik Valente gesproken over wat er precies is gebeurd'' 15:18 304",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/read-trots-op-aanvoerderschap-ik-moet-gewoon-mijn-ding-blijven-doen"
     },
     {
-      "title": "18 december 2026 Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank 18:59 181",
+      "title": "18 december 2026 Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank 18:59 191",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
+    },
+    {
+      "title": "18 december 2026 Rigaux krijgt advies: \"Ik vind Koeman een uitstekende keuze\" 17:07 737",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/rigaux-krijgt-advies-ik-vind-koeman-een-uitstekende-keuze"
+    },
+    {
+      "title": "Feyenoord-huurling Sliti maakt indruk: ''Het lijkt wel alsof je het over Messi hebt''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-huurling-sliti-maakt-indruk-het-lijkt-wel-alsof-je-het-over-messi-hebt"
     },
     {
       "title": "Feyenoord kondigt officieel afscheid aan van Wellenreuther en Bijlow",
@@ -335,19 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
-    },
-    {
-      "title": "Rigaux krijgt advies: \"Ik vind Koeman een uitstekende keuze\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/rigaux-krijgt-advies-ik-vind-koeman-een-uitstekende-keuze"
-    },
-    {
-      "title": "Read: ''Natuurlijk heb ik Valente gesproken over wat er precies is gebeurd''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/read-trots-op-aanvoerderschap-ik-moet-gewoon-mijn-ding-blijven-doen"
     }
   ],
-  "updated": "2026-12-19T12:40:28.968904+00:00"
+  "updated": "2026-12-19T17:19:22.147906+00:00"
 }
