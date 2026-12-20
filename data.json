@@ -145,10 +145,10 @@
     {
       "position": 1,
       "team": "PSV",
-      "played": 16,
-      "wins": 12,
+      "played": 17,
+      "wins": 13,
       "draws": 2,
-      "points": 38
+      "points": 41
     },
     {
       "position": 2,
@@ -249,7 +249,7 @@
     {
       "position": 14,
       "team": "PEC Zwolle",
-      "played": 16,
+      "played": 17,
       "wins": 4,
       "draws": 5,
       "points": 17
@@ -289,34 +289,40 @@
   ],
   "fr12": [
     {
-      "title": "20 december 2026 Feyenoord sluit zorgwekkende eerste seizoenshelft af met ruime nederlaag 16:25 771",
+      "title": "20 december 2026 Feyenoord sluit zorgwekkende eerste seizoenshelft af met ruime nederlaag 16:25 824",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-sluit-zorgwekkende-eerste-seizoenshelft-af-met-ruime-nederlaag"
     },
     {
-      "title": "20 december 2026 Hulshoff zag duel kantelen: \"Daar heb ik verder geen woord aan vuil gemaakt\" 17:15 532",
+      "title": "20 december 2026 Hulshoff zag duel kantelen: \"Daar heb ik verder geen woord aan vuil gemaakt\" 17:15 560",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/hulshoff-ziet-duel-kantelen-daar-heb-ik-verder-geen-woord-aan-vuil-gemaakt"
     },
     {
-      "title": "20 december 2026 El Ahmadi vreest voor Feyenoord: \"Het is een seizoen met weinig perspectief\" 16:58 240",
+      "title": "20 december 2026 El Ahmadi vreest voor Feyenoord: \"Het is een seizoen met weinig perspectief\" 16:58 266",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/el-ahmadi-vreest-voor-feyenoord-het-is-een-seizoen-met-weinig-perspectief"
-    },
-    {
-      "title": "\"Feyenoord moet alle zeilen bijzetten om überhaupt Europees voetbal te spelen\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-moet-alle-zeilen-bijzetten-om-uberhaupt-europees-voetbal-te-spelen"
     },
     {
       "title": "Eredivisie: Feyenoord eindigt eerste seizoenshelft op teleurstellende zesde plek",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/eredivisie-feyenoord-eindigt-eerste-seizoenshelft-op-teleurstellende-zesde-plek"
+    },
+    {
+      "title": "\"Dan krijg je ook een bepaalde dynamiek met supporters die onnodig is\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/dan-krijg-je-ook-een-bepaalde-dynamiek-met-supporters-die-onnodig-is"
+    },
+    {
+      "title": "\"Feyenoord moet alle zeilen bijzetten om überhaupt Europees voetbal te spelen\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-moet-alle-zeilen-bijzetten-om-uberhaupt-europees-voetbal-te-spelen"
     },
     {
       "title": "Broer van Anis Hadj Moussa zorgt voor speculatie met bericht op Instagram",
@@ -341,13 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/hulshoff-ziet-duel-kantelen-daar-heb-ik-verder-geen-woord-aan-vuil-gemaakt"
-    },
-    {
-      "title": "Van den Elshout: \"Iedereen is verslagen en het is lastig om te verwerken\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-den-elshout-iedereen-is-verslagen-en-het-is-lastig-om-te-verwerken"
     }
   ],
-  "updated": "2026-12-20T18:55:21.286174+00:00"
+  "updated": "2026-12-20T22:13:36.115206+00:00"
 }
