@@ -18,8 +18,8 @@
       "date": "2026-12-20T13:30:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "FC Twente '65",
-      "score": null,
-      "status": "TIMED"
+      "score": "1 - 0",
+      "status": "IN_PLAY"
     },
     {
       "date": "2027-01-10T13:30:00Z",
@@ -169,7 +169,7 @@
     {
       "position": 4,
       "team": "FC Twente '65",
-      "played": 15,
+      "played": 16,
       "wins": 9,
       "draws": 3,
       "points": 30
@@ -185,10 +185,10 @@
     {
       "position": 6,
       "team": "Feyenoord Rotterdam",
-      "played": 16,
-      "wins": 7,
+      "played": 17,
+      "wins": 8,
       "draws": 5,
-      "points": 26
+      "points": 29
     },
     {
       "position": 7,
@@ -200,22 +200,30 @@
     },
     {
       "position": 8,
-      "team": "FC Groningen",
-      "played": 16,
-      "wins": 5,
+      "team": "NEC",
+      "played": 17,
+      "wins": 6,
       "draws": 5,
-      "points": 20
+      "points": 23
     },
     {
       "position": 9,
-      "team": "NEC",
-      "played": 16,
+      "team": "FC Groningen",
+      "played": 17,
+      "wins": 5,
+      "draws": 6,
+      "points": 21
+    },
+    {
+      "position": 10,
+      "team": "SC Cambuur-Leeuwarden",
+      "played": 17,
       "wins": 5,
       "draws": 5,
       "points": 20
     },
     {
-      "position": 10,
+      "position": 11,
       "team": "Go Ahead Eagles",
       "played": 16,
       "wins": 5,
@@ -223,20 +231,12 @@
       "points": 20
     },
     {
-      "position": 11,
+      "position": 12,
       "team": "SBV Excelsior",
       "played": 16,
       "wins": 6,
       "draws": 2,
       "points": 20
-    },
-    {
-      "position": 12,
-      "team": "SC Cambuur-Leeuwarden",
-      "played": 16,
-      "wins": 5,
-      "draws": 4,
-      "points": 19
     },
     {
       "position": 13,
@@ -273,7 +273,7 @@
     {
       "position": 17,
       "team": "ADO Den Haag",
-      "played": 15,
+      "played": 16,
       "wins": 2,
       "draws": 4,
       "points": 10
@@ -289,22 +289,52 @@
   ],
   "fr12": [
     {
-      "title": "20 december 2026 MATCHDAY! Feyenoord hoopt turbulent jaar positief af te sluiten tegen FC Twente 00:00 355",
+      "title": "20 december 2026 Hulshoff kiest voor Van Persie en Van den Elshout tegen FC Twente 13:21 786",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-hoopt-turbulent-jaar-positief-af-te-sluiten-tegen-fc-twente"
+      "url": "https://www.fr12.nl/nieuws/dit-is-de-opstelling-van-feyenoord-voor-het-duel-met-fc-twente"
     },
     {
-      "title": "18 december 2026 Feyenoord pakt uit met winters voorprogramma tegen FC Twente 19:18 860",
+      "title": "20 december 2026 Veldman staat open voor Feyenoord: \"Als Dévy mij belt, gaan we zeker praten\" 09:22 475",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-pakt-uit-met-winters-voorprogramma-tegen-fc-twente"
+      "url": "https://www.fr12.nl/nieuws/veldman-staat-open-voor-feyenoord-als-devy-mij-belt-gaan-we-zeker-praten"
     },
     {
-      "title": "18 december 2026 Vermoedelijke opstelling: Hulshoff staat voor lastige keuze op linkerflank 18:59 211",
+      "title": "El Ahmadi: \"Hij loopt alle gaten dicht die we de afgelopen weken hebben gezien\"",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/vermoedelijke-opstelling-hulshoff-staat-voor-lastige-keuze-op-linkerflank"
+      "url": "https://www.fr12.nl/nieuws/el-ahmadi-hij-loopt-alle-gaten-dicht-die-we-de-afgelopen-weken-hebben-gezien"
+    },
+    {
+      "title": "Hulshoff over gemis van St. Juste: \"Kan niet zo zijn dat er niemand opstaat\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/hulshoff-over-gemis-van-st-juste-kan-niet-zo-zijn-dat-er-niemand-opstaat"
+    },
+    {
+      "title": "\"Ik zie dat Shaqueel dit seizoen ontzettend grote stappen heeft gemaakt\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/ik-zie-dat-shaqueel-dit-seizoen-ontzettend-grote-stappen-heeft-gemaakt"
+    },
+    {
+      "title": "Hulshoff kiest voor Van Persie en Van den Elshout tegen FC Twente",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/dit-is-de-opstelling-van-feyenoord-voor-het-duel-met-fc-twente"
+    },
+    {
+      "title": "Schaken ziet kwaliteiten bij Borges: \"Hij heeft eigenlijk alle voorwaarden\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/schaken-ziet-kwaliteiten-bij-borges-hij-heeft-eigenlijk-alle-voorwaarden"
+    },
+    {
+      "title": "\"Ik zou het niet durven, maar het geeft wel aan hoeveel bluf hij in zijn spel heeft\"",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/ik-zou-het-niet-durven-maar-het-geeft-wel-aan-hoeveel-bluf-hij-in-zijn-spel-heeft"
     },
     {
       "title": "Veldman staat open voor Feyenoord: \"Als Dévy mij belt, gaan we zeker praten\"",
@@ -317,37 +347,7 @@
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/feyenoord-en-fc-twente-voeren-opvallende-ranglijst-aan-in-eredivisie"
-    },
-    {
-      "title": "MATCHDAY! Feyenoord hoopt turbulent jaar positief af te sluiten tegen FC Twente",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/matchday-feyenoord-hoopt-turbulent-jaar-positief-af-te-sluiten-tegen-fc-twente"
-    },
-    {
-      "title": "Buijs reageert op Feyenoord-geruchten: ''Dan moet Feyenoord zich melden''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/buijs-reageert-op-feyenoord-geruchten-dan-moet-feyenoord-zich-melden"
-    },
-    {
-      "title": "Feyenoord domineert Eredivisie Top 1000: deze spelers staan het hoogst",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-domineert-eredivisie-top-1000-deze-spelers-staan-het-hoogst"
-    },
-    {
-      "title": "Feyenoord-huurling Sliti maakt indruk: ''Het lijkt wel alsof je het over Messi hebt''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-huurling-sliti-maakt-indruk-het-lijkt-wel-alsof-je-het-over-messi-hebt"
-    },
-    {
-      "title": "Feyenoord kondigt officieel afscheid aan van Wellenreuther en Bijlow",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-neemt-tegen-fc-twente-en-psv-afscheid-van-wellenreuther-en-bijlow"
     }
   ],
-  "updated": "2026-12-20T08:24:46.294636+00:00"
+  "updated": "2026-12-20T14:45:09.183570+00:00"
 }
