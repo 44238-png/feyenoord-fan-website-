@@ -36,13 +36,6 @@
       "status": "TIMED"
     },
     {
-      "date": "2027-01-23T17:45:00Z",
-      "home": "Feyenoord Rotterdam",
-      "away": "PEC Zwolle",
-      "score": null,
-      "status": "TIMED"
-    },
-    {
       "date": "2027-01-31T13:30:00Z",
       "home": "AZ",
       "away": "Feyenoord Rotterdam",
@@ -50,81 +43,88 @@
       "status": "TIMED"
     },
     {
-      "date": "2027-02-13T00:00:00Z",
+      "date": "2027-02-07T13:30:00Z",
+      "home": "Feyenoord Rotterdam",
+      "away": "PEC Zwolle",
+      "score": null,
+      "status": "TIMED"
+    },
+    {
+      "date": "2027-02-13T15:30:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "NEC",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-02-20T00:00:00Z",
+      "date": "2027-02-20T17:45:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "Telstar 1963",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-02-27T00:00:00Z",
+      "date": "2027-02-28T13:30:00Z",
       "home": "AFC Ajax",
       "away": "Feyenoord Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-03-06T00:00:00Z",
+      "date": "2027-03-06T20:00:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "SC Heerenveen",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-03-13T00:00:00Z",
+      "date": "2027-03-13T17:45:00Z",
       "home": "Go Ahead Eagles",
       "away": "Feyenoord Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-03-20T00:00:00Z",
+      "date": "2027-03-21T11:15:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "SC Cambuur-Leeuwarden",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-04-03T00:00:00Z",
+      "date": "2027-04-03T14:30:00Z",
       "home": "Fortuna Sittard",
       "away": "Feyenoord Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-04-10T00:00:00Z",
+      "date": "2027-04-11T10:15:00Z",
       "home": "ADO Den Haag",
       "away": "Feyenoord Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-04-24T00:00:00Z",
+      "date": "2027-04-24T18:00:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "Sparta Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-05-01T00:00:00Z",
+      "date": "2027-05-01T14:30:00Z",
       "home": "Feyenoord Rotterdam",
       "away": "Willem II Tilburg",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
-      "date": "2027-05-08T00:00:00Z",
+      "date": "2027-05-09T10:15:00Z",
       "home": "FC Utrecht",
       "away": "Feyenoord Rotterdam",
       "score": null,
-      "status": "SCHEDULED"
+      "status": "TIMED"
     },
     {
       "date": "2027-05-16T12:30:00Z",
@@ -289,65 +289,65 @@
   ],
   "fr12": [
     {
-      "title": "21 december 2026 Supporter blikt terug op aanvaring met Hadj Moussa: \"Hij heeft ook dingen gezegd\" 13:25 1066",
+      "title": "22 december 2026 Portugese media: Hugo Oliveira hoog op verlanglijst Feyenoord 14:25 438",
       "summary": "",
       "date": "",
-      "url": "https://www.fr12.nl/nieuws/supporter-blikt-terug-op-aanvaring-met-hadj-moussa-hij-heeft-ook-dingen-gezegd"
+      "url": "https://www.fr12.nl/nieuws/portugese-media-hugo-oliveira-hoog-op-verlanglijst-feyenoord"
     },
     {
-      "title": "21 december 2026 Twijfels over keeperswissel Feyenoord: ''Er zit niet zo veel verschil in'' 20:01 458",
+      "title": "21 december 2026 Twijfels over keeperswissel Feyenoord: ''Er zit niet zo veel verschil in'' 20:01 483",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/twijfels-over-keeperswissel-feyenoord-er-zit-niet-zo-veel-verschil-in"
     },
     {
-      "title": "21 december 2026 Van Hanegem en ex-teamgenoot pleiten voor nieuwe keeper: \"Bijlow altijd proberen\" 16:51 1336",
+      "title": "21 december 2026 Van Hanegem en ex-teamgenoot pleiten voor nieuwe keeper: \"Bijlow altijd proberen\" 16:51 1357",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/van-hanegem-en-ex-teamgenoot-pleiten-voor-nieuwe-keeper-bijlow-altijd-proberen"
+    },
+    {
+      "title": "'Feyenoord kan naam doorstrepen: Schreuder nadert akkoord met Amerikaanse club'",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/feyenoord-kan-naam-doorstrepen-schreuder-nadert-akkoord-met-amerikaanse-club"
+    },
+    {
+      "title": "Portugese media: Hugo Oliveira hoog op verlanglijst Feyenoord",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/portugese-media-hugo-oliveira-hoog-op-verlanglijst-feyenoord"
+    },
+    {
+      "title": "Schaken blij met vertrouwen: ''De club heeft een goed plan met mij''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/schaken-blij-met-vertrouwen-de-club-heeft-een-goed-plan-met-mij"
+    },
+    {
+      "title": "Aanvangstijden bekend: dit is het volledige programma van Feyenoord",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/aanvangstijden-bekend-dit-is-het-volledige-programma-van-feyenoord-na-de-winterstop"
+    },
+    {
+      "title": "Officieel: Jerayno Schaken verlengt contract bij Feyenoord",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/officieel-jerayno-schaken-verlengt-contract-bij-feyenoord-tot-2029"
+    },
+    {
+      "title": "Poldervaart als optie voor Feyenoord 1? ''Dan heb je een probleem bij Onder 21''",
+      "summary": "",
+      "date": "",
+      "url": "https://www.fr12.nl/nieuws/poldervaart-als-optie-voor-feyenoord-1-dan-heb-je-een-probleem-bij-onder-21"
     },
     {
       "title": "Twijfels over toekomst Hadj Moussa: ''Wachten tot de zomer heeft ook geen zin meer''",
       "summary": "",
       "date": "",
       "url": "https://www.fr12.nl/nieuws/twijfels-over-toekomst-hadj-moussa-wachten-tot-de-zomer-heeft-ook-geen-zin-meer"
-    },
-    {
-      "title": "Feyenoord sluit 2026 af als slechtst presterende Eredivisieclub over laatste acht duels",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/feyenoord-sluit-2026-af-als-slechtst-presterende-eredivisieclub-over-laatste-acht-duels"
-    },
-    {
-      "title": "''Ik heb contact met Eenhoorn, maar je moet weten wanneer je van het podium stapt''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/ik-heb-contact-met-eenhoorn-maar-je-moet-weten-wanneer-je-van-het-podium-stapt"
-    },
-    {
-      "title": "Krabbendam hoort nieuws over trainerszoektocht: ''Ze zijn al redelijk ver''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/krabbendam-hoort-nieuws-over-trainerszoektocht-ze-zijn-al-redelijk-ver"
-    },
-    {
-      "title": "Twijfels over keeperswissel Feyenoord: ''Er zit niet zo veel verschil in''",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/twijfels-over-keeperswissel-feyenoord-er-zit-niet-zo-veel-verschil-in"
-    },
-    {
-      "title": "Van Hanegem en ex-teamgenoot pleiten voor nieuwe keeper: \"Bijlow altijd proberen\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/van-hanegem-en-ex-teamgenoot-pleiten-voor-nieuwe-keeper-bijlow-altijd-proberen"
-    },
-    {
-      "title": "Jans gelooft in wederopstanding Feyenoord: \"Maar ik ga het niet doen\"",
-      "summary": "",
-      "date": "",
-      "url": "https://www.fr12.nl/nieuws/jans-gelooft-in-wederopstanding-feyenoord-maar-ik-ga-het-niet-doen"
     }
   ],
-  "updated": "2026-12-22T06:57:44.677605+00:00"
+  "updated": "2026-12-22T14:54:12.796883+00:00"
 }
